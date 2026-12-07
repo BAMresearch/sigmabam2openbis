@@ -1060,6 +1060,9 @@ name = "sigmabam2openbis"
 source = { editable = "." }
 dependencies = [
     { name = "bam-masterdata" },
+    { name = "openpyxl" },
+    { name = "pandas" },
+    { name = "pybis" },
 ]
 
 [package.optional-dependencies]
@@ -1073,6 +1076,9 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "bam-masterdata", specifier = ">=0.18.0" },
+    { name = "openpyxl" },
+    { name = "pandas" },
+    { name = "pybis", specifier = ">=1.37.5" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
     { name = "pytest-timeout", marker = "extra == 'dev'" },
