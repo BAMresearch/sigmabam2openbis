@@ -24,7 +24,7 @@ wheels = [
 
 [[package]]
 name = "bam-masterdata"
-version = "0.15.0"
+version = "0.19.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -39,9 +39,9 @@ dependencies = [
     { name = "rdflib" },
     { name = "structlog" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f7/8b/5099aa2a3077cd9a651551768017b6f6189438f0eb159c7180ebdc71a435/bam_masterdata-0.15.0.tar.gz", hash = "sha256:959072425f4176d3bfd0d47e5bf4991b11152c3be27fea623d9238f25bd2e2ca", size = 2359784, upload-time = "2026-10-19T12:53:44.005Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a6/16/78e1e2c86f046b20d5d2e57c6acdce7e74f05feb422c162ebbee2185cf30/bam_masterdata-0.19.0.tar.gz", hash = "sha256:4a9dd71045326d8f1951c351ce413fa9106cff55f61a4334be84ac67d1151ccf", size = 2737716, upload-time = "2026-11-25T08:59:15.228Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a2/12/14a4699b41d330607bd12321e8767ee70c152cef4fea114b1e01d3245afd/bam_masterdata-0.15.0-py3-none-any.whl", hash = "sha256:5eaec6626bbe88d62440f65145c0a740ca52a8300b15197a612d819fd5e8cc6d", size = 558536, upload-time = "2026-10-19T12:53:42.41Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/28/b35510760ba03773b654ce2e00715b65926e3588baebdc6a79cb8eed8552/bam_masterdata-0.19.0-py3-none-any.whl", hash = "sha256:e59298cb3231172aa97e98a126cc84db8efdb5133a105a0af8cf87995bfca85f", size = 656249, upload-time = "2026-11-25T08:59:13.352Z" },
 ]
 
 [[package]]
@@ -1060,8 +1060,6 @@ name = "sigmabam2openbis"
 source = { editable = "." }
 dependencies = [
     { name = "bam-masterdata" },
-    { name = "pandas" },
-    { name = "pybis" },
 ]
 
 [package.optional-dependencies]
@@ -1074,9 +1072,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bam-masterdata", specifier = ">=0.15.0" },
-    { name = "pandas" },
-    { name = "pybis", specifier = "~=1.37.1rc4" },
+    { name = "bam-masterdata", specifier = ">=0.18.0" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
     { name = "pytest-timeout", marker = "extra == 'dev'" },
